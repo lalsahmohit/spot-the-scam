@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spot the Scam! - Phishing Awareness Game</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-shield-alt"></i> Spot the Scam!
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#learn">Learn</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#quiz">Quiz</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#results" id="results-link" style="display: none;">Results</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section">
+        <div class="container text-center">
+            <div class="hero-content">
+                <h1 class="display-3 fw-bold mb-4">
+                    <i class="fas fa-fish text-danger"></i> Spot the Scam!
+                </h1>
+                <p class="lead mb-4">Learn to identify phishing emails and protect yourself from online scams</p>
+                <div class="hero-stats">
+                    <div class="stat-box">
+                        <i class="fas fa-envelope-open-text fa-2x text-danger"></i>
+                        <h3>10+</h3>
+                        <p>Real Examples</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-question-circle fa-2x text-warning"></i>
+                        <h3>15+</h3>
+                        <p>Quiz Questions</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-trophy fa-2x text-success"></i>
+                        <h3>5</h3>
+                        <p>Badges to Earn</p>
+                    </div>
+                </div>
+                <div class="hero-buttons mt-5">
+                    <a href="#learn" class="btn btn-primary btn-lg me-3">
+                        <i class="fas fa-graduation-cap"></i> Start Learning
+                    </a>
+                    <a href="#quiz" class="btn btn-success btn-lg">
+                        <i class="fas fa-play"></i> Take Quiz
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why It Matters Section -->
+    <section class="info-section bg-light py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h2 class="mb-4"><i class="fas fa-exclamation-triangle text-danger"></i> Why Phishing is Dangerous</h2>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <i class="fas fa-check-circle text-success me-2"></i>
+                            <strong>Identity Theft:</strong> Scammers steal personal information
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-check-circle text-success me-2"></i>
+                            <strong>Financial Loss:</strong> Access to bank accounts and credit cards
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-check-circle text-success me-2"></i>
+                            <strong>Data Breaches:</strong> Compromise of sensitive company data
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-check-circle text-success me-2"></i>
+                            <strong>Malware:</strong> Viruses and ransomware infections
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <div class="alert alert-info">
+                        <h5><i class="fas fa-lightbulb"></i> Did You Know?</h5>
+                        <p class="mb-0">
+                            <strong>91% of cyber attacks</strong> start with a phishing email. 
+                            Learning to spot them is your first line of defense!
+                        </p>
+                    </div>
+                    <div class="alert alert-warning">
+                        <h5><i class="fas fa-clock"></i> Quick Facts</h5>
+                        <ul class="mb-0">
+                            <li>Average time to identify a phishing email: <strong>3 seconds</strong></li>
+                            <li>Most common phishing tactic: <strong>Urgent action required</strong></li>
+                            <li>Best defense: <strong>Think before you click!</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Section -->
+    <section id="learn" class="learning-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <i class="fas fa-book-reader"></i> Learn to Spot the Red Flags
+            </h2>
+            
+            <!-- Red Flags Guide -->
+            <div class="red-flags-guide mb-5">
+                <h3 class="mb-4"><i class="fas fa-flag text-danger"></i> Common Red Flags</h3>
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="flag-card" data-flag="1">
+                            <i class="fas fa-exclamation-circle fa-3x text-danger mb-3"></i>
+                            <h5>Urgent Language</h5>
+                            <p>"Act now!" "Your account will be closed!"</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="flag-card" data-flag="2">
+                            <i class="fas fa-spell-check fa-3x text-warning mb-3"></i>
+                            <h5>Spelling Errors</h5>
+                            <p>Poor grammar and typos are common</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="flag-card" data-flag="3">
+                            <i class="fas fa-link fa-3x text-danger mb-3"></i>
+                            <h5>Suspicious Links</h5>
+                            <p>Hover to check the real URL</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="flag-card" data-flag="4">
+                            <i class="fas fa-envelope fa-3x text-warning mb-3"></i>
+                            <h5>Unknown Sender</h5>
+                            <p>Check the sender's email address</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="flag-card" data-flag="5">
+                            <i class="fas fa-gift fa-3x text-danger mb-3"></i>
+                            <h5>Too Good to Be True</h5>
+                            <p>"You've won!" "Free money!"</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="flag-card" data-flag="6">
+                            <i class="fas fa-key fa-3x text-warning mb-3"></i>
+                            <h5>Asks for Password</h5>
+                            <p>Legitimate companies never ask for passwords</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Tips Section -->
+            <div class="interactive-tips mb-5">
+                <h3 class="mb-4"><i class="fas fa-lightbulb text-warning"></i> Interactive Tips</h3>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="tip-interactive-card" data-tip="1">
+                            <div class="tip-header">
+                                <i class="fas fa-mouse-pointer fa-2x"></i>
+                                <h5>Hover Over Links</h5>
+                            </div>
+                            <div class="tip-content">
+                                <p>Always hover your mouse over links before clicking. The real URL appears in the bottom-left corner of your browser.</p>
+                                <div class="tip-example">
+                                    <strong>Example:</strong> Link says "PayPal" but URL shows "paypal-security.com" - This is a scam!
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="tip-interactive-card" data-tip="2">
+                            <div class="tip-header">
+                                <i class="fas fa-envelope-open-text fa-2x"></i>
+                                <h5>Check the Sender</h5>
+                            </div>
+                            <div class="tip-content">
+                                <p>Look at the full email address, not just the display name. Scammers often use fake names with suspicious domains.</p>
+                                <div class="tip-example">
+                                    <strong>Example:</strong> "Amazon" from "amazon-verify.com" is fake. Real Amazon uses "@amazon.com"
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="tip-interactive-card" data-tip="3">
+                            <div class="tip-header">
+                                <i class="fas fa-question-circle fa-2x"></i>
+                                <h5>When in Doubt, Verify</h5>
+                            </div>
+                            <div class="tip-content">
+                                <p>If you're unsure, contact the company directly through their official website or phone number (not from the email).</p>
+                                <div class="tip-example">
+                                    <strong>Example:</strong> Got a bank email? Go to your bank's official website and log in there to check.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="tip-interactive-card" data-tip="4">
+                            <div class="tip-header">
+                                <i class="fas fa-shield-alt fa-2x"></i>
+                                <h5>Never Share Passwords</h5>
+                            </div>
+                            <div class="tip-content">
+                                <p>Legitimate companies NEVER ask for your password via email. This is always a scam, no exceptions!</p>
+                                <div class="tip-example">
+                                    <strong>Example:</strong> Any email asking for password, SSN, or credit card details is a phishing attempt.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fake Email Examples Section -->
+            <div class="email-examples mb-5">
+                <h3 class="mb-4"><i class="fas fa-times-circle text-danger"></i> Fake Email Examples</h3>
+                <p class="text-muted mb-4">Learn to identify common phishing attempts by examining these fake email examples.</p>
+                
+                <!-- Example 1: Fake Bank Alert -->
+                <div class="email-example mb-4">
+                    <div class="email-header bg-danger text-white p-3">
+                        <h5><i class="fas fa-times-circle"></i> FAKE - Bank Alert</h5>
+                    </div>
+                    <div class="email-body p-4 border border-danger">
+                        <div class="email-from mb-2">
+                            <strong>From:</strong> <span class="text-danger">security@bank-secure.com</span>
+                            <span class="badge bg-danger ms-2">SUSPICIOUS</span>
+                        </div>
+                        <div class="email-subject mb-3">
+                            <strong>Subject:</strong> <span class="text-danger">URGENT: Your Account Will Be Closed!</span>
+                        </div>
+                        <div class="email-content">
+                            <p>Dear Customer,</p>
+                            <p>We have detected suspicious activity on your account. <strong class="text-danger">Click here immediately</strong> to verify your identity or your account will be closed in 24 hours!</p>
+                            <p>Verify Now: <a href="#" class="text-danger">http://bank-verify-now.com</a></p>
+                            <p class="text-muted small">This is a fake email. Red flags: Urgent language, suspicious link, generic greeting</p>
+                        </div>
+                        <div class="red-flags-highlight mt-3">
+                            <button class="btn btn-sm btn-outline-danger" onclick="highlightFlags(this, 1)">
+                                <i class="fas fa-search"></i> Show Red Flags
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Real Email Examples Section -->
+            <div class="email-examples">
+                <h3 class="mb-4"><i class="fas fa-check-circle text-success"></i> Real Email Examples</h3>
+                <p class="text-muted mb-4">Compare these legitimate emails to understand what real company communications look like.</p>
+                
+                <!-- Example 1: Real Bank Alert -->
+                <div class="email-example mb-4">
+                    <div class="email-header bg-success text-white p-3">
+                        <h5><i class="fas fa-check-circle"></i> REAL - Bank Alert</h5>
+                    </div>
+                    <div class="email-body p-4 border border-success">
+                        <div class="email-from mb-2">
+                            <strong>From:</strong> <span class="text-success">noreply@yourbank.com</span>
+                            <span class="badge bg-success ms-2">LEGITIMATE</span>
+                        </div>
+                        <div class="email-subject mb-3">
+                            <strong>Subject:</strong> <span class="text-success">Security Alert: New Login Detected</span>
+                        </div>
+                        <div class="email-content">
+                            <p>Hello [Your Name],</p>
+                            <p>We noticed a new login to your account from a new device. If this was you, no action is needed.</p>
+                            <p>If you don't recognize this activity, please log in to your account at <strong>yourbank.com</strong> (not via this email) and change your password.</p>
+                            <p class="text-success small"><i class="fas fa-check-circle"></i> <strong>Good signs:</strong> No urgent language, no suspicious links, proper branding, uses official domain</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example 2: Real Netflix Email -->
+                <div class="email-example mb-4">
+                    <div class="email-header bg-success text-white p-3">
+                        <h5><i class="fas fa-check-circle"></i> REAL - Netflix Payment</h5>
+                    </div>
+                    <div class="email-body p-4 border border-success">
+                        <div class="email-from mb-2">
+                            <strong>From:</strong> <span class="text-success">info@netflix.com</span>
+                            <span class="badge bg-success ms-2">LEGITIMATE</span>
+                        </div>
+                        <div class="email-subject mb-3">
+                            <strong>Subject:</strong> <span class="text-success">Update Your Payment Method</span>
+                        </div>
+                        <div class="email-content">
+                            <p>Hi [Your Name],</p>
+                            <p>We couldn't process your payment. Please update your payment method by logging into your account at <strong>netflix.com/account</strong>.</p>
+                            <p>If you have questions, visit our Help Center.</p>
+                            <p class="text-success small"><i class="fas fa-check-circle"></i> <strong>Good signs:</strong> Uses official @netflix.com domain, no urgent threats, directs to official website</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example 3: Fake Job Offer -->
+                <div class="email-example mb-4">
+                    <div class="email-header bg-danger text-white p-3">
+                        <h5><i class="fas fa-times-circle"></i> FAKE - Job Offer</h5>
+                    </div>
+                    <div class="email-body p-4 border border-danger">
+                        <div class="email-from mb-2">
+                            <strong>From:</strong> <span class="text-danger">hr@google-job-offers.com</span>
+                            <span class="badge bg-danger ms-2">SUSPICIOUS</span>
+                        </div>
+                        <div class="email-subject mb-3">
+                            <strong>Subject:</strong> <span class="text-danger">Congratulations! You Got the Job!</span>
+                        </div>
+                        <div class="email-content">
+                            <p>Hello,</p>
+                            <p>We are pleased to offer you a position at Google! <strong class="text-danger">Reply immediately</strong> with your Social Security Number and bank account details to secure your position.</p>
+                            <p>Salary: $10,000/week! No experience needed!</p>
+                            <p class="text-muted small">This is a fake email. Red flags: Too good to be true, asks for sensitive info, suspicious domain</p>
+                        </div>
+                        <div class="red-flags-highlight mt-3">
+                            <button class="btn btn-sm btn-outline-danger" onclick="highlightFlags(this, 2)">
+                                <i class="fas fa-search"></i> Show Red Flags
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example 4: Fake Prize Winner -->
+                <div class="email-example mb-4">
+                    <div class="email-header bg-danger text-white p-3">
+                        <h5><i class="fas fa-times-circle"></i> FAKE - Prize Winner</h5>
+                    </div>
+                    <div class="email-body p-4 border border-danger">
+                        <div class="email-from mb-2">
+                            <strong>From:</strong> <span class="text-danger">winner@lottery-prize.com</span>
+                            <span class="badge bg-danger ms-2">SUSPICIOUS</span>
+                        </div>
+                        <div class="email-subject mb-3">
+                            <strong>Subject:</strong> <span class="text-danger">🎉 YOU WON $1,000,000! 🎉</span>
+                        </div>
+                        <div class="email-content">
+                            <p>Congratulations!</p>
+                            <p>You have won $1,000,000 in our lottery! <strong class="text-danger">Click here</strong> to claim your prize. You must respond within 2 hours!</p>
+                            <p>Claim Now: <a href="#" class="text-danger">http://claim-prize-now.com</a></p>
+                            <p class="text-muted small">This is a fake email. Red flags: Unrealistic prize, urgent deadline, suspicious link</p>
+                        </div>
+                        <div class="red-flags-highlight mt-3">
+                            <button class="btn btn-sm btn-outline-danger" onclick="highlightFlags(this, 3)">
+                                <i class="fas fa-search"></i> Show Red Flags
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="quiz-section py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <i class="fas fa-question-circle"></i> Test Your Knowledge
+            </h2>
+            
+            <!-- Progress Bar -->
+            <div class="quiz-progress mb-4">
+                <div class="progress" style="height: 30px;">
+                    <div class="progress-bar progress-bar-striped progress-bar-animated" 
+                         role="progressbar" 
+                         id="quiz-progress" 
+                         style="width: 0%">
+                        <span id="progress-text">Question 0 of 15</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Score Display -->
+            <div class="score-display text-center mb-4">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="score-box">
+                            <i class="fas fa-check-circle fa-2x text-success"></i>
+                            <h3 id="correct-score">0</h3>
+                            <p>Correct</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="score-box">
+                            <i class="fas fa-times-circle fa-2x text-danger"></i>
+                            <h3 id="incorrect-score">0</h3>
+                            <p>Incorrect</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="score-box">
+                            <i class="fas fa-star fa-2x text-warning"></i>
+                            <h3 id="total-score">0</h3>
+                            <p>Score</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz Container -->
+            <div id="quiz-container" class="quiz-container">
+                <!-- Questions will be dynamically loaded here -->
+            </div>
+
+            <!-- Badges Section -->
+            <div class="badges-section mt-5">
+                <h3 class="text-center mb-4"><i class="fas fa-trophy"></i> Earn Badges</h3>
+                <div class="row" id="badges-container">
+                    <!-- Badges will be displayed here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="results-section py-5" style="display: none;">
+        <div class="container">
+            <div class="results-card text-center">
+                <div id="results-icon" class="mb-4">
+                    <i class="fas fa-trophy fa-5x text-warning"></i>
+                </div>
+                <h2 id="results-title" class="mb-4">Quiz Complete!</h2>
+                <div class="final-score mb-4">
+                    <h1 id="final-score-display" class="display-1 fw-bold">0%</h1>
+                    <p id="results-message" class="lead"></p>
+                </div>
+                
+                <!-- Enhanced Score Tracker -->
+                <div class="results-breakdown mb-5">
+                    <h3 class="mb-4"><i class="fas fa-chart-bar"></i> Score Breakdown</h3>
+                    <div class="row mb-4">
+                        <div class="col-md-4">
+                            <div class="stat-card bg-success text-white p-4 rounded">
+                                <i class="fas fa-check fa-2x mb-2"></i>
+                                <h3 id="final-correct">0</h3>
+                                <p>Correct Answers</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="stat-card bg-danger text-white p-4 rounded">
+                                <i class="fas fa-times fa-2x mb-2"></i>
+                                <h3 id="final-incorrect">0</h3>
+                                <p>Incorrect Answers</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="stat-card bg-info text-white p-4 rounded">
+                                <i class="fas fa-list fa-2x mb-2"></i>
+                                <h3 id="total-questions">0</h3>
+                                <p>Total Questions</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Progress Visualization -->
+                    <div class="score-visualization mb-4">
+                        <div class="progress" style="height: 40px; border-radius: 20px; overflow: hidden;">
+                            <div class="progress-bar bg-success" id="correct-bar" style="width: 0%; transition: width 1s ease;">
+                                <strong>Correct</strong>
+                            </div>
+                            <div class="progress-bar bg-danger" id="incorrect-bar" style="width: 0%; transition: width 1s ease;">
+                                <strong>Incorrect</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detailed Feedback -->
+                <div class="detailed-feedback mb-5">
+                    <h3 class="mb-4"><i class="fas fa-comments"></i> Detailed Feedback</h3>
+                    <div id="feedback-details" class="feedback-details">
+                        <!-- Feedback will be dynamically generated -->
+                    </div>
+                </div>
+
+                <div class="safety-tips mt-5">
+                    <h3 class="mb-4"><i class="fas fa-shield-alt"></i> Safety Tips</h3>
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            <div class="tip-card p-3 border rounded">
+                                <i class="fas fa-mouse-pointer fa-2x text-primary mb-2"></i>
+                                <h5>Hover Before Clicking</h5>
+                                <p>Always hover over links to see the real URL</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="tip-card p-3 border rounded">
+                                <i class="fas fa-envelope-open-text fa-2x text-success mb-2"></i>
+                                <h5>Check the Sender</h5>
+                                <p>Verify the email address, not just the name</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="tip-card p-3 border rounded">
+                                <i class="fas fa-question-circle fa-2x text-warning mb-2"></i>
+                                <h5>When in Doubt, Don't</h5>
+                                <p>If something seems suspicious, it probably is</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="results-buttons mt-5">
+                    <button class="btn btn-primary btn-lg me-3" onclick="restartQuiz()">
+                        <i class="fas fa-redo"></i> Retry Quiz
+                    </button>
+                    <a href="#learn" class="btn btn-success btn-lg me-3">
+                        <i class="fas fa-book"></i> Review Learning Section
+                    </a>
+                    <a href="#home" class="btn btn-outline-primary btn-lg">
+                        <i class="fas fa-home"></i> Back to Home
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">
+                <i class="fas fa-shield-alt"></i> Stay Safe Online | 
+                Created for Cybersecurity Awareness
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
